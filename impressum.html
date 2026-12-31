@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add('js')</script>
+<!-- ENTFERNEN sobald Impressum+Datenschutz live & freigegeben -->
+<meta name="robots" content="noindex, nofollow">
+<title>Impressum | Joshua Hasselblatt</title>
+<meta name="description" content="Impressum von Joshua Hasselblatt, traumasensible, körperorientierte Begleitung in Mannheim und online.">
+<meta property="og:title" content="Impressum | Joshua Hasselblatt">
+<meta property="og:description" content="Impressum von Joshua Hasselblatt, traumasensible, körperorientierte Begleitung in Mannheim und online.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<!-- bei Go-Live auf echte Domain -->
+<meta property="og:url" content="https://lechcode.github.io/joshua-hasselblatt-vorschau/impressum.html">
+<meta property="og:image" content="https://lechcode.github.io/joshua-hasselblatt-vorschau/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="theme-color" content="#D3E1E6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23F8D568'/%3E%3Cpath d='M20 7v12.5a5.5 5.5 0 0 1-11 0' fill='none' stroke='%23231C14' stroke-width='4.4'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/commissioner.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<header class="kopf fest"><div class="kopf__in">
+  <a class="marke" href="index.html">Joshua Hasselblatt</a>
+  <nav id="menue" aria-label="Hauptnavigation"><a href="index.html#session">Session</a><a href="index.html#angebot">Angebot</a><a href="index.html#stimmen">Stimmen</a><a href="index.html#ueber">Über mich</a><a class="nur-mobil" href="index.html#kontakt">Kennenlernen</a></nav>
+  <a class="knopf knopf--klein" href="index.html#kontakt">Kennenlernen</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menue">Menü</button>
+</div></header>
+<main id="inhalt" class="recht">
+<h1>Impressum</h1>
+<h2>Angaben gemäß § 5 DDG</h2><p>Joshua Hasselblatt<br>N3 18<br>68161 Mannheim<br>Deutschland</p>
+<h2>Kontakt</h2><p>Telefon: <a href="tel:+4915678475412">+49 1567 8475412</a><br>E-Mail: <a href="mailto:kontakt@joshuahasselblatt.com">kontakt@joshuahasselblatt.com</a></p>
+<h2>Umsatzsteuer</h2><p>Kleinunternehmer gemäß § 19 UStG. Es wird keine Umsatzsteuer berechnet.</p>
+<h2>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2><p>Joshua Hasselblatt, Anschrift wie oben</p>
+<h2>Verbraucherstreitbeilegung</h2><p>Ich bin nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
+<h2>Hinweis zu meiner Arbeit</h2><p>Meine Begleitung ist Coaching und Körperarbeit. Sie ist keine Psychotherapie und keine Heilbehandlung und ersetzt keine ärztliche, psychotherapeutische oder heilpraktische Diagnose oder Behandlung. Wenn du dich in einer akuten Krise befindest, wende dich bitte an eine Ärztin, einen Arzt oder eine psychotherapeutische Praxis.</p>
+<h2>Urheberrecht</h2><p>Texte und Fotos auf dieser Website unterliegen dem deutschen Urheberrecht. Eine Verwendung außerhalb dieser Website ist nur mit meiner Zustimmung erlaubt.</p>
+</main>
+<footer class="fuss" data-k="nacht">
+  <p class="fuss__satz">Joshua Hasselblatt. Traumasensible, körperorientierte Begleitung in Mannheim und online.</p>
+  <div class="fuss__l"><a href="https://www.instagram.com/joshua.hasselblatt/" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/@joshua.hasselblatt/videos" target="_blank" rel="noopener">YouTube</a><a href="https://open.spotify.com/show/31F14RptNssCMvetUncz3x" target="_blank" rel="noopener">Podcast auf Spotify</a><a href="tel:+4915678475412">+49 1567 8475412</a></div>
+  <div class="fuss__l"><span>© 2026 Joshua Hasselblatt</span><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><span class="lc-credit">Website gebaut von <a href="https://lechcode.de" target="_blank" rel="noopener">Lechcode</a></span></div>
+</footer>
+<script>
+const b=document.querySelector('.burger'),de=document.documentElement;
+function menue(auf){de.classList.toggle('offen',auf);b.setAttribute('aria-expanded',auf);b.textContent=auf?'Schließen':'Menü'}
+b.addEventListener('click',()=>menue(!de.classList.contains('offen')));
+document.querySelectorAll('.kopf a').forEach(a=>a.addEventListener('click',()=>menue(false)));
+addEventListener('keydown',e=>{if(e.key==='Escape')menue(false)});
+</script>
+</body>
+</html>
